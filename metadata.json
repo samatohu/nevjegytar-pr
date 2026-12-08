@@ -1,0 +1,6 @@
+{
+  "name": "Névjegytár",
+  "description": "Modern névjegykezelő JSON fájl alapú adattárolással, kereséssel, szűréssel, szerkesztéssel és Material Design megjelenéssel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
