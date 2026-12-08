@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  nevjegytar:
+    build: .
+    container_name: nevjegytar-app
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./contacts.json:/app/contacts.json
+    restart: unless-stopped
+    environment:
+      - PORT=3000
+      - NODE_ENV=production
